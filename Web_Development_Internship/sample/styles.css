@@ -1,0 +1,39 @@
+body {
+    background-color: lightblue;
+}
+h1 {
+    font-family: times new roman;
+    color: navy;
+    text-align: center;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+p {
+    font-family: times new roman;
+    font-size: 20px;
+    padding: 20px;
+    margin: 10px;
+}
+hr {
+    border: none;
+    height: 2px;
+    background-color: blue;
+}
+h2 {
+    font-family: times new roman;
+    color: navy;
+    text-align: left;
+}
+.skills-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;   
+}
+@media screen and (max-width: 600px) {
+    .skills-container {
+        flex-direction: column;
+    }
+}
