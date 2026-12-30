@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"content="Mahendra Prasad M - Web Developer Portfolio">
+  <title>Mahendra Prasad M | Web Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+
+<header>
+  <nav class="navbar">
+    <a href="#home" class="logo">M<span>.</span>Mahendra Prasad</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeBtn" class="theme-btn" aria-label="Switch theme"> ☀ </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false"> ☰ </button>
+    </div>
+  </nav>
+</header>
+
+
+<!-- ================= HOME SECTION ================= -->
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+    <h1> Hi, I'm <span>Mahendra Prasad M</span> </h1>
+    <h2>Web Developer</h2>
+    <p class="hero-description"> I'm an MCA student and aspiring software developer interested in web technologies, AI and application development.I enjoy building useful and modern digital solutions. 
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary-btn"> View My Projects </a>
+      <a href="assets/resume.pdf" class="btn secondary-btn" download> Download Resume </a>
+    </div>
+    <div class="social-links">
+      <a href="https://github.com/Mahendra668" target="_blank" rel="noopener noreferrer"> GitHub </a>
+      <a href="https://linkedin.com/in/mahendra-prasad-m" target="_blank" rel="noopener noreferrer"> LinkedIn </a>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mahendraprasath558@gmail.com" target="_blank" rel="noopener noreferrer"> Email </a>
+    </div>
+    </div>
+    <div class="hero-image">
+      <img src="assets/profile.png" alt="Mahendra Prasad M">
+    </div>
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about" class="section about-section">
+  <div class="section-heading">
+    <p>GET TO KNOW ME</p>
+    <h2>About <span>Me</span></h2>
+  </div>
+  <div class="about-container">
+    <div class="about-content">
+      <h3>Hello! I'm Mahendra Prasad M</h3>
+      <p>I'm an MCA student and aspiring software developer interested in web technologies, AI and application development.</p>
+      <p>I enjoy developing applications, exploring new technologies and solving real-world problems through programming.</p>
+      <p>I have worked on academic and personal projects involving Python, web development, API integration and database management.</p>
+      <p>My goal is to improve my software development skills and build useful, reliable and user-friendly applications.</p>
+      <a href="assets/resume.pdf" class="btn primary-btn" download> Download My Resume </a>
+    </div>
+    <div class="about-details">
+      <div class="detail-card">
+        <h4>Name</h4>
+        <p>Mahendra Prasad M</p>
+      </div>
+      <div class="detail-card">
+        <h4>Education</h4>
+        <p>Master of Computer Applications</p>
+      </div>
+      <div class="detail-card">
+        <h4>College</h4>
+        <p>Mepco Schlenk Engineering College</p>
+      </div>
+      <div class="detail-card">
+        <h4>Interests</h4>
+        <p>Web Development, AI and Software Development</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section id="projects" class="section">
+  <div class="section-heading">
+     <p>MY WORK</p>
+     <h2>My <span>Projects</span></h2>
+    </div>
+    <div class="project-container">
+
+  <!-- ARIA Project -->
+
+    <div class="project-card">
+      <img src="assets/projects/aria.png" alt="ARIA AI assistant project" class="project-image">
+      <div class="project-content">
+        <h3>ARIA – AI-Powered Interactive Assistant</h3>
+        <p>A Python-based voice-controlled desktop assistant supporting real-time conversational interaction and modular automation tools.</p>
+        <div class="tech-tags"> <span>Python</span> <span>Gemini API</span> <span>Java</span> <span>Automation</span> </div>
+        <a href="https://github.com/Mahendra668/Project/tree/8c057fbefe7bb62c96115eba64331d520d05daa2/Mark-XXX" target="_blank" rel="noopener noreferrer" class="project-link"> View GitHub → </a>
+      </div>
+    </div> 
+
+  <!-- On-Duty Project -->
+
+    <div class="project-card">
+      <img src="assets/projects/onduty.png" alt="On-Duty Form Management System" class="project-image">
+      <div class="project-content">
+        <h3>On-Duty Form Management System</h3>
+        <p>A web application developed for students to submit and manage on-duty requests with multi-level approval workflows and SQL-based data management.</p>
+        <div class="tech-tags"> <span>Web Development</span> <span>SQL</span> <span>Database Design</span> </div>
+        <span class="project-link">Academic Project </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= SKILLS SECTION ================= -->
+
+<section class="skills-section" id="skills">
+  <div class="section-heading">
+    <h2>Technical Skills</h2>
+    <p>My technical knowledge and tools used in software development.</p>
+  </div>
+
+  <!-- Category Filters -->
+
+  <div class="skills-filters">
+    <button class="filter-btn active" data-filter="all"> All Skills </button>
+    <button class="filter-btn" data-filter="backend"> Backend & Databases </button>
+    <button class="filter-btn" data-filter="frontend"> Frontend & UI/UX </button>
+     <button class="filter-btn" data-filter="tools"> Tools & Analytics </button>
+  </div>
+
+  <!-- Skills Cards -->
+
+  <div class="skills-grid">
+    <div class="skill-card" data-category="backend">
+      <div class="skill-info">
+        <span class="skill-icon">☕</span>
+        <div>
+          <h3>Java</h3>
+          <p>Programming</p>
+        </div>
+        <span class="skill-percent">65%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="65%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="backend">
+      <div class="skill-info">
+        <span class="skill-icon">🐍</span>
+        <div>
+          <h3>Python</h3>
+          <p>Programming & Backend</p>
+        </div>
+        <span class="skill-percent">65%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="65%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="frontend">      
+      <div class="skill-info">
+        <span class="skill-icon">JS</span>
+        <div>
+          <h3>JavaScript</h3>
+          <p>Web Development</p>
+        </div>
+        <span class="skill-percent">60%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="60%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="frontend">
+      <div class="skill-info">
+        <span class="skill-icon">⚛️</span>
+        <div>
+          <h3>React</h3>
+          <p>Frontend Development</p>
+        </div>
+        <span class="skill-percent">40%</span>
+      </div>
+
+      <div class="progress-bar">
+        <span data-width="40%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="backend">
+      <div class="skill-info">
+        <span class="skill-icon">N</span>
+        <div>
+          <h3>Node.js</h3>
+          <p>Backend Development</p>
+        </div>
+        <span class="skill-percent">50%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="50%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="backend">
+      <div class="skill-info">
+        <span class="skill-icon">DB</span>
+        <div>
+          <h3>MySQL</h3>
+          <p>Database Management</p>
+        </div>
+        <span class="skill-percent">65%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="65%"></span>
+      </div>
+    </div>
+    
+    <div class="skill-card" data-category="frontend">
+      <div class="skill-info">
+        <span class="skill-icon">🌐</span>
+        <div>
+          <h3>HTML5</h3>
+          <p>Web Structure</p>
+        </div>
+        <span class="skill-percent">85%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="85%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="frontend">        
+      <div class="skill-info">
+        <span class="skill-icon">🎨</span>
+        <div>
+          <h3>CSS3</h3>
+          <p>Web Styling</p>
+        </div>
+        <span class="skill-percent">75%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="75%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="tools">    
+      <div class="skill-info">
+        <span class="skill-icon">🔧</span>
+        <div>
+          <h3>Git & GitHub</h3>
+          <p>Version Control</p>
+        </div>
+        <span class="skill-percent">60%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="60%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card" data-category="tools">
+      <div class="skill-info">
+        <span class="skill-icon">📊</span>
+        <div>
+          <h3>Power BI</h3>
+          <p>Data Analytics</p>
+        </div>
+        <span class="skill-percent">50%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="50%"></span>
+      </div>    
+    </div>
+
+    <div class="skill-card" data-category="tools">
+      <div class="skill-info">
+        <span class="skill-icon">💻</span>
+        <div>
+          <h3>VS Code</h3>
+          <p>Development Tool</p>
+        </div>
+        <span class="skill-percent">80%</span>
+      </div>
+      <div class="progress-bar">
+        <span data-width="80%"></span>
+      </div>
+    </div>  
+  </div>
+</section>
+
+
+
+<!-- ================= EDUCATION SECTION ================= -->
+
+<section id="education" class="section">
+  <div class="section-heading">
+    <p>MY ACADEMIC BACKGROUND</p>
+    <h2>My <span>Education</span></h2>
+  </div>
+  
+  <div class="education-container">
+    <div class="education-card">
+      <span>2025 – 2027</span>
+      <h3>Master of Computer Applications (MCA)</h3>
+      <p>Mepco Schlenk Engineering College</p>
+      <p>Anna University</p>
+      <p>CGPA: 6.8</p>
+    </div>
+    
+    <div class="education-card">
+      <span>2022 – 2025</span>'
+      <h3>B.Sc. Software Systems</h3>
+      <p>Sri Krishna Arts and Science College</p>
+      <p>Bharathiar University</p>
+      <p>CGPA: 6.8</p>
+    </div>
+    
+    <div class="education-card">
+      <span>2021 – 2022</span>
+      <h3>Higher Secondary Certificate (HSC)</h3>
+      <p>K.V.S Matric Higher Secondary School</p>
+      <p>Virudhunagar</p>
+    </div>
+          
+    <div class="education-card">
+      <span>2019 – 2020</span>
+      <h3>Secondary School Leaving Certificate (SSLC)</h3>
+      <p>K.V.S Matric Higher Secondary School</p>
+      <p>Virudhunagar</p>  
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= CERTIFICATIONS SECTION ================= -->
+
+<section id="certifications" class="section skills-section">
+  <div class="section-heading">
+    <p>MY ACHIEVEMENTS</p>
+    <h2>My <span>Certifications</span></h2>
+  </div>
+  
+  <div class="cert-container">
+    <div class="cert-card">              
+      <h3>Cloud Computing</h3>
+      <p>NPTEL – 2026</p>
+    </div>
+
+    <div class="cert-card">
+      <h3>AWS Cloud Practitioner Essentials</h3>
+      <p>NASSCOM FutureSkills Prime – 2024</p>
+    </div>
+
+    <div class="cert-card">
+      <h3>Microsoft Azure Fundamentals</h3>
+      <p>Coursera – 2023</p>
+    </div>
+    
+    <div class="cert-card">        
+      <h3>Cloud-Native Development with OpenShift & Kubernetes</h3>
+      <p>Red Hat / Coursera – 2023</p>
+    </div>
+          
+    <div class="cert-card">
+      <h3>Core Java Specialization</h3>
+      <p>LearnQuest / Coursera – 2023</p>
+    </div>
+  </div>  
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact" class="section">
+  <div class="section-heading">
+    <h2>Contact <span>Me</span></h2>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-info">
+      <h3>Let's Connect</h3>
+      <p>Feel free to reach out via email or directly connect through social platforms.</p>         
+      <p> <strong>Email:</strong><br> mahendraprasath558@gmail.com </p>
+      <p> <strong>GitHub:</strong><br> github.com/Mahendra668 </p>
+      <p> <strong>LinkedIn:</strong><br> linkedin.com/in/mahendra-prasad-m </p>
+    </div>
+    
+    <form id="contactForm" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="subject" placeholder="Subject" required>
+
+      <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn primary-btn"> Send Message </button>
+      <p id="formStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2026 Mahendra Prasad M. All Rights Reserved.</p>
+  <a href="#home">Back to Top ↑</a>
+</footer>
+
+
+<!-- JavaScript -->
+ <script src="js/script.js"></script>
+
+</body>
+</html>
